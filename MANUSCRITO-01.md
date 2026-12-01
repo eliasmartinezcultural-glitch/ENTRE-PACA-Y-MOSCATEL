@@ -266,7 +266,7 @@ El libro incorporará esas voces con respeto y sin convertir una memoria individ
 
 **Historia local y transformación agraria**
 - Consejo Federal de Inversiones / COPADE (2006). *Plan de Ordenamiento Territorial y Ambiental en las localidades de Añelo, San Patricio del Chañar y Sauzal Bonito. Primer informe parcial*. Coordinación: Arq. Laura Edit Perilli. Consultado especialmente el apartado histórico de la microrregión, pp. impresas 34–35. [PDF](https://www.argentina.gob.ar/sites/default/files/plan_de_ordenamiento_territorial_y_ambiental_para_las_localidades_des_anelo_san_patricio_del_chanar_y_sauzal_bonito_0.pdf).
-- Municipalidad de San Patricio del Chañar. “Identidad”. Reseña institucional que menciona la mensura de Tressens hacia 1913 y antecedentes de la colonia Tratayén. [Página institucional](https://www.sanpatricio.gob.ar/identidad). Fecha de consulta: 1 de diciembre de 2026.
+- Municipalidad de San Patricio del Chañar. “Identidad”. Reseña institucional que menciona la mensura de Tressens hacia 1913 y antecedentes de la colonia Tratayén. [Página institucional](https://www.sanpatricio.gob.ar/identidad). Fecha de consulta: 30 de noviembre de 2026.
 - Honorable Legislatura del Neuquén (2019). “46.º aniversario de San Patricio del Chañar”. Diario de Sesiones. [PDF](https://www.legislaturaneuquen.gob.ar/SVRFILES/hln/documentos/DiaSesio/XLVIII/DXLVIII_08.pdf).
 - Carta Orgánica Municipal de San Patricio del Chañar. Boletín Oficial de la Provincia del Neuquén, 13 de febrero de 2004. [PDF](https://boficial.neuquen.gov.ar/Boletines/bo04021302862a.pdf).
 
