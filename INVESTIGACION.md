@@ -105,24 +105,27 @@ Antes de pasar al manuscrito, cada dato relevante deberá tener:
 - **No confirmado:** no incorporar como hecho al manuscrito.
 
 La bibliografía final deberá consignar los datos completos de cada obra y las páginas efectivamente utilizadas. No se citará una obra que no haya sido consultada.
-## Actualización de investigación — 1 de diciembre de 2026
 
-### Nuevas fuentes académicas consultadas
+## Actualización de investigación — 30 de noviembre de 2026
 
-**Arqueología del noreste neuquino y Bajo del Añelo**
-- Rindel, Diego D.; Pérez, S. Iván; Romero Villanueva, Guadalupe; Gobbo, Diego; Feely, Anabel (2018). “Investigaciones arqueológicas en el noreste de Neuquén: evidencias materiales y tendencias distribucionales preliminares”. *Intersecciones en Antropología*, 19, 99–110. El trabajo identifica al Bajo del Añelo como una de las áreas con mayor intensidad de ocupación dentro de la región estudiada; retoma diez sitios relevados por Hajduk (1979), con cerámica, restos arqueofaunísticos, materiales líticos y dos sitios con arte rupestre. Menciona Médano Chato y un tiesto fechado por termoluminiscencia entre ca. 1500 y 900 años AP. **Límite:** evidencia regional del Bajo del Añelo; no equivale a evidencia del casco urbano actual. [Texto consultado](https://www.academia.edu/122412802/Archaeological_research_in_northeastern_neuquen_material_evidence_and_preliminary_distributional_trends).
-- Gordón, Florencia et al. (2019). “Estructura espacial y dinámica temporal de la ocupación humana de Neuquén (Patagonia argentina) durante el Pleistoceno final-Holoceno”. *Intersecciones en Antropología*, 20(1), 93–105. Compila 184 fechados georreferenciados provinciales; caracteriza la ocupación de Neuquén como temprana y espacialmente discontinua, con profundidad temporal aproximada de 12.000 años calibrados AP. **Límite:** síntesis provincial, no datación local del actual San Patricio del Chañar. [PDF](https://rid.unrn.edu.ar/bitstream/20.500.12049/7161/1/Gordon%20Beguelin%20et%20al%202019%20Espacio-temporal%20NQN.pdf).
+### Fuente complementaria para el paisaje productivo contemporáneo
 
-**Pueblos indígenas y fronteras**
-- Delrio, Walter; Guiñazú, Samanta; Bianchi, Marcia; Bechis, Florencia; Sabatier, Yamila; Arias, Pablo; Cañuqueo, Lorena (2018). “Cartografías y construcciones de espacios fronterizos en Norpatagonia (fines del siglo XIX)”. *Revista TEFROS*, 16(2), 6–50. Analiza representaciones territoriales y relaciones interétnicas y de poder, incluyendo perspectivas estatales, privadas y de pueblos mapuche y tehuelche. [Artículo](https://www2.hum.unrc.edu.ar/ojs/index.php/tefros/article/view/686).
-- Aguirre, Carla Sabrina (2020). “Habitar el ‘desierto’. Derecho a la tierra y territorialidad indígena en el sur de Neuquén, 1885–1955”. *Anuario*, 33. Aporta un marco para estudiar derechos sobre la tierra y procesos de reconstitución comunitaria mapuche. **Límite:** el caso se centra en el sur neuquino; no trasladar sus conclusiones directamente al departamento Añelo. [PDF](https://anuariodehistoria.unr.edu.ar/index.php/Anuario/article/download/301/359?inline=1).
-- Aguirre, Sabrina (2022). “La organización comunitaria indígena en la provincia de Neuquén, Argentina. Propuestas para su análisis en el largo plazo (siglo XX - inicios del siglo XXI)”. *Boletín Americanista*. DOI: 10.1344/BA2022.84.1010. [Artículo](https://doi.org/10.1344/BA2022.84.1010).
+**Consejo Federal de Inversiones y Corporación Vitivinícola Argentina (2024).** *Caracterización edafoclimática de las regiones vitivinícolas de la Argentina. Provincia de Neuquén. Informe final*. Autores: Rosana Vallone, Alicia Apcarian, Perla Imbellone, Martín Cavagnaro, Carla Pappalardo, Sonia Fioretti, Cristian Chavarini y Luciano Santoni.
 
-### Contradicciones documentales que no deben ocultarse
+- Enlace: https://cfi.org.ar/uploads/2024/05/Neuquen_114_0.pdf
+- El informe estudia variables de clima, geología, geomorfología, suelos y paisaje. En sus páginas iniciales identifica las regiones vitivinícolas del Valle Inferior del río Neuquén y del Valle Inferior del río Limay.
+- Describe el Valle Inferior del río Neuquén como un valle longitudinal angosto, con bardas, estepa, viñedos tecnificados y parcelas productivas próximas a la matriz urbana.
+- **Uso editorial:** sirve para explicar el paisaje vitivinícola y las condiciones ambientales del presente. No es una fuente para reconstruir el paisaje de 1973 ni para fechar la implantación inicial de las chacras del Chañar.
+- **Precaución:** comprobar en los documentos cartográficos y anexos qué datos corresponden específicamente al área de San Patricio del Chañar y cuáles describen una región más amplia.
 
-1. **Tratayén:** la reseña institucional municipal menciona una mensura de Tressens hacia 1913; el informe CFI 2006 ubica la conformación de la colonia alrededor de 1920. Ambos presentan la desaparición por una crecida como presunción, no como hecho probado. Recuperar plano y expedientes originales.
-2. **Propiedad de El Chañar y concesión de riego:** el informe CFI 2006 dice que vecinos de Cinco Saltos adquirieron El Chañar en 1966 y que Gasparri Hnos. adquirió 20.000 ha en 1968; el Diario de Sesiones de la Legislatura provincial de 2019 ofrece otra secuencia y menciona al Frigorífico Cipolletti S.A. y una concesión de riego fechada en 1966. La reseña municipal también detalla una adquisición por Frigorífico Cipolletti y su posterior absorción por Gasparri. No fusionar las versiones sin escrituras, registros catastrales y expediente de concesión.
-3. **Fundación:** el 21/05/1973 es la fecha reconocida por la Carta Orgánica Municipal; falta incorporar y examinar el Decreto Provincial 1339 y el acta administrativa original para documentar el acto fundacional con mayor precisión.
+### Pista para el archivo fotográfico local
 
-### Nuevo borrador
-Se creó MANUSCRITO-01.md con presentación, introducción y seis capítulos narrativos en estado de borrador, además de notas de verificación y bibliografía consultada. No es todavía una edición final.
+Una nota de Chañar Digital publicada el 9 de octubre de 2026 informa sobre la muestra permanente «Huellas, Agua y Tierra – Historia Visual de San Patricio del Chañar», instalada en la Hostería El Chañar, y atribuye la recopilación al fotógrafo Gustavo Celayes.
+
+- Enlace: https://www.chanardigital.com.ar/articulo/2026/10/san-patricio-del-chanar-recupera-su-memoria-inauguraron-la-muestra-fotografica-huellas-agua-y-tierra.php
+- **Valor:** pista concreta para localizar un archivo fotográfico de interés para los capítulos de transformación del paisaje y vida comunitaria.
+- **Límite:** la noticia no acredita derechos de reproducción ni autoriza el uso de las imágenes en este libro. Identificar titularidad, procedencia, fechas y permisos antes de incorporar cualquier fotografía.
+
+### Corrección de fecha de consulta
+
+En la versión anterior de este documento figuraba «1 de diciembre de 2026» como fecha de consulta de la página municipal. La fecha correcta de esta actualización es **30 de noviembre de 2026**. La fecha de consulta debe reflejar el día efectivo en que se revisó cada fuente.
